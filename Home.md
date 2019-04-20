@@ -1,10 +1,10 @@
 # 玉英/宝钱
 
-It is a my first time to feel new things by myself control.
+> It is a my first time to feel new things by myself control.
 
-Yuying, it is a pleasure for me, I want to share with you! Are you happy?
+> Yuying, it is a pleasure for me, I want to share with you! Are you happy?
 
-Despite it`s just for fun, but I learned it seriously.
+> Despite it`s just for fun, but I learned it seriously.
 
 把时间当做朋友，一切都是积累。
 
